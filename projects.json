@@ -75,6 +75,15 @@
 			"kind": "tool",
 			"status": "early",
 			"repo": "idunworks/crayon-o-matic"
+		},
+		{
+			"slug": "season-packs",
+			"name": "Season packs",
+			"tagline": "Give any Svelte site a holiday coat: snow, a string of lights that glows at night, your mascot in a santa hat, something silly sliding across the screen. One JSON file and a folder of pictures, switched off again in January.",
+			"kind": "tool",
+			"status": "early",
+			"repo": "idunworks/season-packs",
+			"demo": "/?theme=jul"
 		}
 	]
 }
