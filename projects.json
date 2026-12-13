@@ -91,7 +91,8 @@
 			"tagline": "A live map of ships and aircraft from open feeds, with rules you set that flag the odd ones, nearly always for a dull reason. Written twice, in Python and in Go. Self-hosted.",
 			"kind": "service",
 			"status": "live",
-			"demo": "/blipwatch"
+			"demo": "/blipwatch",
+			"repo": "Tdude/blipwatch"
 		}
 	]
 }
